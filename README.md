@@ -1,5 +1,4 @@
-# Flexible-memoization
-[![Actions Status](https://github.com/ebonnal/flexible-memoization/workflows/unit-tests/badge.svg)](https://github.com/ebonnal/flexible-memoization/actions) [![Actions Status](https://github.com/ebonnal/flexible-memoization/workflows/deploy-package/badge.svg)](https://github.com/ebonnal/flexible-memoization/actions)
+# Flexible Memoization
 
 A *Scala* memoization library whose goals are to:
 
@@ -13,7 +12,7 @@ A *Scala* memoization library whose goals are to:
 - [Caffeine](https://github.com/ben-manes/caffeine)
 - [KeyChain](https://github.com/craiig/keychain-tools/tree/master/udf-hash)
 
-*Extract from [master thesis](https://bonnal-enzo.github.io/masterthesis.html):*
+# Extract from [my master's thesis](https://ebonnal.github.io/masterthesis.html):
 
 ## 3.2. Usage overview
 This section will briefly explain how one can use *flexible-memoization*.  
